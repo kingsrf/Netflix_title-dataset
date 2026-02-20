@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+venv/
+.env
+
+netflix_titles.csv
+movies_only.csv
+
+.DS_Store
+Thumbs.db
+
+.ipynb_checkpoints/
